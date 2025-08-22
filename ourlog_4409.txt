@@ -1,0 +1,34 @@
+Sun Jul 13 12:04:55 GMT+05:30 2025 D/Util: Network SSID: = <unknown ssid>
+ speed :65
+txLinkSpeedMbps:65
+rxLinkSpeedMbps72
+ ipAddress= 192.168.1.7
+Sun Jul 13 12:04:55 GMT+05:30 2025 D/Util: wifiName=<unknown ssid>, curIpAddress=192.168.1.7
+Sun Jul 13 12:04:55 GMT+05:30 2025 D/SplashScreen: packageName=com.airbeamtv.lgapp packageNamecom.airbeamtv.lg
+Sun Jul 13 12:04:55 GMT+05:30 2025 D/DummyMirrorToTVSDK: DummyMirrorToTVSDK init Mirror for LG TV
+Sun Jul 13 12:04:55 GMT+05:30 2025 D/DeviceManager: DeviceManager started
+Sun Jul 13 12:04:55 GMT+05:30 2025 D/SplashScreen: startDLNAService
+Sun Jul 13 12:04:55 GMT+05:30 2025 D/UpnpSingleton: initInstance
+Sun Jul 13 12:04:55 GMT+05:30 2025 D/FlingController: startDiscovery
+Sun Jul 13 12:04:55 GMT+05:30 2025 D/SplashScreen: Start discovery...
+Sun Jul 13 12:04:56 GMT+05:30 2025 D/DeviceManager: got a unknown device (RemoteDevice) Identity: (RemoteDeviceIdentity) UDN: uuid:79393285-7a49-472f-a7cd-5a3d9403ef8c, Descriptor: http://192.168.1.6:1045/, Root: true of type urn:lge:device:tv:1 model Name 43LM5600PTC friendlyName [LG] webOS TV LM5600PTC
+Sun Jul 13 12:04:57 GMT+05:30 2025 D/DeviceManager: got a unknown device (RemoteDevice) Identity: (RemoteDeviceIdentity) UDN: uuid:33075baf-5489-2079-f46b-5298b7be6805, Descriptor: http://192.168.1.6:1568/, Root: true of type urn:schemas-upnp-org:device:Basic:1 model Name LG Smart TV friendlyName [LG] webOS TV LM5600PTC
+Sun Jul 13 12:04:57 GMT+05:30 2025 D/DeviceManager: adding connect SDK device [LG] webOS TV LM5600PTC
+Sun Jul 13 12:04:57 GMT+05:30 2025 D/ConnectSDKRenderer: ConnectSDKRenderer [LG] webOS TV LM5600PTC
+Sun Jul 13 12:04:57 GMT+05:30 2025 D/WebSocketService: WebSocketService
+Sun Jul 13 12:04:57 GMT+05:30 2025 D/DeviceManager: other device null for [LG] webOS TV LM5600PTC
+Sun Jul 13 12:04:57 GMT+05:30 2025 D/DeviceManager: renderer device is new [LG] webOS TV LM5600PTC aliasLGDLNATV
+Sun Jul 13 12:04:57 GMT+05:30 2025 D/ConnectSDKRenderer: onCapabilityUpdated on [LG] webOS TV LM5600PTC
+Sun Jul 13 12:04:57 GMT+05:30 2025 D/WebSocketService: web server onstart
+Sun Jul 13 12:04:58 GMT+05:30 2025 D/DeviceManager: got a UPNP device (RemoteDevice) Identity: (RemoteDeviceIdentity) UDN: uuid:76918953-9e5f-e65c-ea27-8d68aa177daf, Descriptor: http://192.168.1.6:1188/, Root: true model Name LG TV friendlyName [LG] webOS TV LM5600PTC
+Sun Jul 13 12:04:58 GMT+05:30 2025 D/KRenderer: device [LG] webOS TV LM5600PTC has manufacturer LG Electronics. manufacturerURL http://www.lge.com modelName LG TV
+Sun Jul 13 12:04:58 GMT+05:30 2025 D/KRenderer: device name [LG] webOS TV LM5600PTC service name urn:upnp-org:serviceId:AVTransport uri /AVTransport/76918953-9e5f-e65c-ea27-8d68aa177daf/scpd.xml
+Sun Jul 13 12:04:58 GMT+05:30 2025 D/KRenderer: device name [LG] webOS TV LM5600PTC service name urn:upnp-org:serviceId:ConnectionManager uri /ConnectionManager/76918953-9e5f-e65c-ea27-8d68aa177daf/scpd.xml
+Sun Jul 13 12:04:58 GMT+05:30 2025 D/KRenderer: device name [LG] webOS TV LM5600PTC service name urn:upnp-org:serviceId:RenderingControl uri /RenderingControl/76918953-9e5f-e65c-ea27-8d68aa177daf/scpd.xml
+Sun Jul 13 12:04:58 GMT+05:30 2025 D/KRenderer: device [LG] webOS TV LM5600PTC alias LGDLNATV modelNameLG TV
+Sun Jul 13 12:04:58 GMT+05:30 2025 D/DeviceManager: setting dlnaRenderer
+Sun Jul 13 12:04:58 GMT+05:30 2025 D/ConnectSDKRenderer: setDlnaRenderer[LG] webOS TV LM5600PTC
+Sun Jul 13 12:04:58 GMT+05:30 2025 D/KRenderer: this alias=LGDLNATV, otherDevice alias=LGDLNATV, friendlyName=[LG] webOS TV LM5600PTC
+Sun Jul 13 12:04:58 GMT+05:30 2025 D/DeviceManager: already has a higher priority device [LG] webOS TV LM5600PTC. cur device alias= LGDLNATV
+Sun Jul 13 12:05:06 GMT+05:30 2025 D/ConnectSDKRenderer: onDeviceDisconnected
+Sun Jul 13 12:05:06 GMT+05:30 2025 D/ConnectSDKRenderer: onDeviceDisconnected
